@@ -17,6 +17,7 @@ Aquí se muestra el diagrama de flujo que representa el funcionamiento del progr
 **2. Introducción.**
 
 Al abrir el programa aparece un mensaje de bienvenida.
+
 ![Captura de pantalla 2022-05-24 181527](https://user-images.githubusercontent.com/80200748/170084060-f0423a9c-8a7b-4506-a8fa-a45767ba4361.png)
 
 **3. Menú.**
@@ -32,3 +33,10 @@ La función menu imprime estas cuatro opciones y permite escoger cual de ellas s
 
 ![Captura de pantalla 2022-05-24 181835](https://user-images.githubusercontent.com/80200748/170084232-4f677915-9843-46e5-9950-5632fd6d8d83.png)
 
+Una vez se inicia sesión aparece un mensaje diciendo que el juego ya ha empezado.
+
+![Captura de pantalla 2022-05-24 182928](https://user-images.githubusercontent.com/80200748/170086373-778292dc-9f71-40b0-b520-01977311c9c0.png)
+
+**3. Juego.**
+
+Al entrar al juego se presentan 4 opciones:
