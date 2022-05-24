@@ -46,5 +46,7 @@ Al entrar al juego se presentan 4 opciones:
 3. Dificultad alta: El juego empieza con la dificultad alta.
 4. Volver al menú principal: En caso de no querer jugar, se puede volver al menú principal.
 
+La función menu de elección de dificultad imprime estas cuatro opciones y permite escoger cual de ellas se desea ejecutar. La siguiente imagen muestra como se ve el menú de elección de dificultad.
+
 ![Captura de pantalla 2022-05-24 184053](https://user-images.githubusercontent.com/80200748/170088218-e2c20c74-0285-4d9c-9295-cf31b237a68f.png)
 
