@@ -23,10 +23,11 @@ Al abrir el programa aparece un mensaje de bienvenida.
 
 El menú presenta 4 opciones:
 
-Usuario ya registrado: Iniciar sesión si previamente el usuario ha sido registrado (A los tres intentos fallidos se vuelve al menú)
-Registrar un nuevo usuario: Registra un nuevo usuario, pidiendo un nombre de usuario y una contraseña.
-Borrar usuario: Se borra un usuario, pidiendo nombre de usuario y contraseña.
-Salir del programa: El programa se cierra.
+1. Usuario ya registrado: Iniciar sesión si previamente el usuario ha sido registrado (A los tres intentos fallidos se vuelve al menú)
+2. Registrar un nuevo usuario: Registra un nuevo usuario, pidiendo un nombre de usuario y una contraseña.
+3. Borrar usuario: Se borra un usuario, pidiendo nombre de usuario y contraseña.
+4. Salir del programa: El programa se cierra.
+
 La función menu imprime estas cuatro opciones y permite escoger cual de ellas se desea ejecutar. La siguiente imagen muestra como se ve el menú.
 
 ![Captura de pantalla 2022-05-24 181835](https://user-images.githubusercontent.com/80200748/170084232-4f677915-9843-46e5-9950-5632fd6d8d83.png)
