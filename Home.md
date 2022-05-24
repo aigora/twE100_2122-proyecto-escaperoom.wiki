@@ -8,10 +8,9 @@ El SCAPE ROOM es un juego de preguntas, en donde el jugador elige la dificultad 
 Superar la puntuación límite de la dificultad establecida.
 
 ## **Funcionamiento.**
-**1.Diagrama de flujo**
+**1. Diagrama de flujo**
 Aquí se muestra el diagrama de flujo que representa el funcionamiento del programa realizado.
 ![descarga](https://user-images.githubusercontent.com/80200748/170071810-d666339b-3997-4bde-98cd-4818498f3ecd.png)
-
-**2.Menú**
+**2. Menú**
 
 
