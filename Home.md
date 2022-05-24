@@ -9,21 +9,25 @@ Superar la puntuación límite de la dificultad establecida.
 
 ## **Funcionamiento.**
 **1. Diagrama de flujo**
+
 Aquí se muestra el diagrama de flujo que representa el funcionamiento del programa realizado.
 
 ![descarga](https://user-images.githubusercontent.com/80200748/170071810-d666339b-3997-4bde-98cd-4818498f3ecd.png)
 
 **2. Introducción.**
+
 Al abrir el programa aparece un mensaje de bienvenida.
 ![Captura de pantalla 2022-05-24 181527](https://user-images.githubusercontent.com/80200748/170084060-f0423a9c-8a7b-4506-a8fa-a45767ba4361.png)
 
 **3. Menú.**
+
 El menú presenta 4 opciones:
 
 Usuario ya registrado: Iniciar sesión si previamente el usuario ha sido registrado (A los tres intentos fallidos se vuelve al menú)
 Registrar un nuevo usuario: Registra un nuevo usuario, pidiendo un nombre de usuario y una contraseña.
 Borrar usuario: Se borra un usuario, pidiendo nombre de usuario y contraseña.
 Salir del programa: El programa se cierra.
-La función "menu" imprime estas cuatro opciones y permite escoger cual de ellas se desea ejecutar. La siguiente imagen muestra como se ve el menú.
+La función menu imprime estas cuatro opciones y permite escoger cual de ellas se desea ejecutar. La siguiente imagen muestra como se ve el menú.
+
 ![Captura de pantalla 2022-05-24 181835](https://user-images.githubusercontent.com/80200748/170084232-4f677915-9843-46e5-9950-5632fd6d8d83.png)
 
