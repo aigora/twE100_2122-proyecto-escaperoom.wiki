@@ -14,17 +14,17 @@ Aquí se muestra el diagrama de flujo que representa el funcionamiento del progr
 
 ![Captura de pantalla 2022-05-24 183543](https://user-images.githubusercontent.com/80200748/170087414-91cedbe0-511c-4aa4-a947-fb852220edc7.png)
 
-**2. Introducción.**
+**2. Introducción**
 
 Al abrir el programa aparece un mensaje de bienvenida.
 
 ![Captura de pantalla 2022-05-24 181527](https://user-images.githubusercontent.com/80200748/170084060-f0423a9c-8a7b-4506-a8fa-a45767ba4361.png)
 
-**3. Menú.**
+**3. Menú**
 
 El menú presenta 4 opciones:
 
-1. Usuario ya registrado: Iniciar sesión si previamente el usuario ha sido registrado (A los tres intentos fallidos se vuelve al menú)
+1. Usuario ya registrado: Iniciar sesión si previamente el usuario ha sido registrado (A los tres intentos fallidos se vuelve al menú).
 2. Registrar un nuevo usuario: Registra un nuevo usuario, pidiendo un nombre de usuario y una contraseña.
 3. Borrar usuario: Se borra un usuario, pidiendo nombre de usuario y contraseña.
 4. Salir del programa: El programa se cierra.
@@ -37,6 +37,14 @@ Una vez se inicia sesión aparece un mensaje diciendo que el juego ya ha empezad
 
 ![Captura de pantalla 2022-05-24 182928](https://user-images.githubusercontent.com/80200748/170086373-778292dc-9f71-40b0-b520-01977311c9c0.png)
 
-**3. Juego.**
+**4. Juego**
 
 Al entrar al juego se presentan 4 opciones:
+
+1. Dificultad baja: El juego empieza con la dificultad baja.
+2. Dificultad media: El juego empieza con la dificultad media.
+3. Dificultad alta: El juego empieza con la dificultad alta.
+4. Volver al menú principal: En caso de no querer jugar, se puede volver al menú principal.
+
+![Captura de pantalla 2022-05-24 184053](https://user-images.githubusercontent.com/80200748/170088218-e2c20c74-0285-4d9c-9295-cf31b237a68f.png)
+
