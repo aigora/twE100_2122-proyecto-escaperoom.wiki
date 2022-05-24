@@ -18,7 +18,7 @@ Aquí se muestra el diagrama de flujo que representa el funcionamiento del progr
 
 Al abrir el programa aparece un mensaje de bienvenida.
 
-![Captura de pantalla 2022-05-24 181527](https://user-images.githubusercontent.com/80200748/170084060-f0423a9c-8a7b-4506-a8fa-a45767ba4361.png)
+![Captura de pantalla 2022-05-24 193404](https://user-images.githubusercontent.com/80200748/170097524-e95a1042-d3bc-4a79-893c-1b9faa6abc58.png)
 
 **3. Menú**
 
