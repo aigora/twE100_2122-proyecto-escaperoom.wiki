@@ -37,7 +37,7 @@ Una vez se inicia sesión aparece un mensaje diciendo que el juego ya ha empezad
 
 ![Captura de pantalla 2022-05-24 182928](https://user-images.githubusercontent.com/80200748/170086373-778292dc-9f71-40b0-b520-01977311c9c0.png)
 
-**4. Juego**
+**4. Menú Juego**
 
 Al entrar al juego se presentan 4 opciones:
 
@@ -49,4 +49,16 @@ Al entrar al juego se presentan 4 opciones:
 La función menu de elección de dificultad imprime estas cuatro opciones y permite escoger cual de ellas se desea ejecutar. La siguiente imagen muestra como se ve el menú de elección de dificultad.
 
 ![Captura de pantalla 2022-05-24 184053](https://user-images.githubusercontent.com/80200748/170088218-e2c20c74-0285-4d9c-9295-cf31b237a68f.png)
+
+**5. Jugabilidad**
+
+Escojas las dificultad que escojas, la forma de jugar al juego es la misma.
+
+![Captura de pantalla 2022-05-24 185644](https://user-images.githubusercontent.com/80200748/170091114-c7b02b03-e758-4b4e-8855-feb02c62c57b.png)
+
+Primero te sale un mensaje diciendo que dificultad has elegido y previamente te sale una pregunta con 4 opciones, tecleas la letra correspondiente a la respuesta que creas correcta y te dice si esta bien o mal, y a continuación sale otra pregunta y así hasta que se acaben. Una vez acabado el examen te dice si tu puntuación es apta para aprobar o para repetir el examen, como se muestra en la siguiente imagen.
+
+![Captura de pantalla 2022-05-24 190212](https://user-images.githubusercontent.com/80200748/170091934-729ec152-4dcd-4930-8c89-e2609e9cc62c.png)
+
+Conviene aclarar que cada respuesta incorrecta es equivalente a una respuesta correcta.
 
