@@ -33,11 +33,11 @@ La función menu imprime estas cuatro opciones y permite escoger cual de ellas s
 
 ![Captura de pantalla 2022-05-24 181835](https://user-images.githubusercontent.com/80200748/170084232-4f677915-9843-46e5-9950-5632fd6d8d83.png)
 
+Para esto se ha utilizado la funcion `void Menu_Inicial ()` que hace que se impriman todas esas opciones, además de utilizar la función `void Hora()` para que en cada parte del codigo te aparezca la fecha y hora del día que estas jugando.
+
 Una vez se inicia sesión aparece un mensaje diciendo que el juego ya ha empezado.
 
 ![Captura de pantalla 2022-05-24 182928](https://user-images.githubusercontent.com/80200748/170086373-778292dc-9f71-40b0-b520-01977311c9c0.png)
-
-Para esto se ha utilizado la funcion `void Menu_Inicial ()` que hace que se impriman todas esas opciones.
 
 **4. Menú Juego**
 
