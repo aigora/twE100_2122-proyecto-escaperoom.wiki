@@ -12,7 +12,7 @@ Superar la puntuación límite de la dificultad establecida.
 
 Aquí se muestra el diagrama de flujo que representa el funcionamiento del programa realizado.
 
-![Captura de pantalla 2022-05-24 183543](https://user-images.githubusercontent.com/80200748/170087414-91cedbe0-511c-4aa4-a947-fb852220edc7.png)
+![Captura de pantalla 2022-07-04 100023](https://user-images.githubusercontent.com/80200748/177109639-3ad2ddb3-fe17-49e7-97f2-0048b01e5f6b.png)
 
 **2. Introducción**
 
