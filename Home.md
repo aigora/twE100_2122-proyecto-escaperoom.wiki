@@ -62,3 +62,6 @@ Primero te sale un mensaje diciendo que dificultad has elegido y previamente te 
 
 Conviene aclarar que cada respuesta incorrecta es equivalente a una respuesta correcta.
 
+
+
+
