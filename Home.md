@@ -37,6 +37,8 @@ Una vez se inicia sesión aparece un mensaje diciendo que el juego ya ha empezad
 
 ![Captura de pantalla 2022-05-24 182928](https://user-images.githubusercontent.com/80200748/170086373-778292dc-9f71-40b0-b520-01977311c9c0.png)
 
+Para esto se ha utilizado la funcion `void Menu_Inicial ()` que hace que se impriman todas esas opciones.
+
 **4. Menú Juego**
 
 Al entrar al juego se presentan 4 opciones:
