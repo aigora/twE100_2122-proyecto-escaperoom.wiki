@@ -54,7 +54,7 @@ La función menu de elección de dificultad imprime estas cuatro opciones y perm
 
 **5. Jugabilidad**
 
-Escojas las dificultad que escojas, la forma de jugar al juego es la misma.
+Escojas las dificultad que escojas, la forma de jugar al juego es la misma. Esto se hace con un vector `char preguntas1[][100]` en donde se ponen todas las preguntas y las respuestas con otro vector `char opciones1[][100]` y así para cada dificultad, en total tres veces.
 
 ![Captura de pantalla 2022-05-24 185644](https://user-images.githubusercontent.com/80200748/170091114-c7b02b03-e758-4b4e-8855-feb02c62c57b.png)
 
